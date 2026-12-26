@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Diagnóstico grátis: quanto seu vendedor está deixando na mesa?</title>
-<meta name="description" content="Responda 8 perguntas em menos de 1 minuto e descubra onde seu time está perdendo vendas no WhatsApp.">
+<meta name="description" content="Responda 9 perguntas em menos de 1 minuto e descubra onde seu time está perdendo vendas no WhatsApp.">
 <!-- Meta Pixel · Pixel Venda Destravada -->
 <script>
 !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
@@ -105,6 +105,8 @@ details p{margin:8px 0 0;color:#d6d3d1}
 .roi b{color:#fbbf24}
 .ps{background:#ffffff0a;border:1px dashed #ffffff44;border-radius:16px;padding:18px;margin-top:24px;font-size:17px;color:#e7e5e4}
 .ps b{color:#fff}
+.said{display:grid;gap:8px;margin:0 0 14px}.said div{display:flex;gap:10px;align-items:flex-start;background:#ffffff0d;border:1px solid #ffffff22;border-radius:12px;padding:11px 14px;font-size:16px;color:#fff}.said div::before{content:"✓";flex:none;width:22px;height:22px;border-radius:50%;background:var(--gr);color:#0b2e17;font-weight:900;font-size:13px;display:flex;align-items:center;justify-content:center;margin-top:1px}
+.redo{display:block;text-align:center;margin:18px auto 0;background:none;border:0;color:#a8a29e;text-decoration:underline;font-family:inherit;font-size:14px;cursor:pointer}
 .legal{max-width:620px;margin:0 auto 10px;font-size:11px;line-height:1.5;color:#8a8580;text-align:left}
 footer{color:#a8a29e;font-size:12px;text-align:center;padding:30px 20px 40px}
 footer a{color:#fff}
@@ -118,9 +120,9 @@ footer a{color:#fff}
   <section id="intro">
     <div class="alert">⚠ DIAGNÓSTICO GRATUITO · 60 SEGUNDOS</div>
     <h1>Quanto dinheiro <span class="r">seu vendedor está deixando na mesa</span> todo mês?</h1>
-    <p class="sub">O cliente chega pelo anúncio que <b>você</b> pagou, pergunta o preço… e some. Responda 8 perguntas e descubra onde seu time está perdendo vendas no WhatsApp, e quanto isso está custando para você.</p>
+    <p class="sub">O cliente chega pelo anúncio que <b>você</b> pagou, pergunta o preço… e some. Responda 9 perguntas rápidas e descubra onde seu time está perdendo vendas no WhatsApp, e quanto isso está custando para você.</p>
     <div class="chips">
-      <span class="chip"><span class="ck">✓</span> Menos de 1 minuto</span>
+      <span class="chip"><span class="ck">✓</span> Cerca de 1 minuto</span>
       <span class="chip"><span class="ck">✓</span> Resultado na hora</span>
       <span class="chip"><span class="ck">✓</span> Sem cadastro</span>
     </div>
@@ -165,13 +167,16 @@ footer a{color:#fff}
     <h2 id="rtitle"></h2>
     <div class="find" id="finds"></div>
 
+    <h2 style="margin-top:6px">Você mesmo disse:</h2>
+    <div class="said" id="said"></div>
+    <p class="sub" style="font-size:17px" id="saidclose"></p>
+
     <div class="leak">
-      <div class="k">Valor das conversas que morrem no seu WhatsApp</div>
+      <div class="k">Simulação: se cada vendedor recuperar só 1 venda por semana</div>
       <div class="huge" id="leakm"></div>
-      <div style="color:#fecaca;font-size:15px">por mês, pelas faixas que você informou</div>
-      <div class="row"><span>Recuperando só 1 em cada 10</span><b id="stakem"></b></div>
+      <div style="color:#fecaca;font-size:15px">a mais por mês, com o seu time e o seu ticket</div>
       <div class="row"><span>Em 12 meses</span><b id="stakey"></b></div>
-      <div class="row"><span>Cada dia sem padrão</span><b id="staked"></b></div>
+      <div class="row"><span>Cada semana sem padrão</span><b id="staked"></b></div>
     </div>
 
     <h2>Ou você padroniza o atendimento agora, <span class="r">ou continua pagando anúncio para o concorrente vender.</span></h2>
@@ -200,10 +205,11 @@ footer a{color:#fff}
     </div>
     <div class="ps"><b>P.S.:</b> amanhã seu time vai receber mais "tá caro", mais "vou pensar" e mais clientes que visualizam e somem. A única pergunta é se eles vão responder no improviso ou com o padrão. Você decide agora.</div>
     <a class="cta" href="https://pay.kiwify.com.br/m59H9L0" style="margin-top:22px">QUERO O PADRÃO NO MEU TIME</a>
+    <button class="redo" id="redo">Refazer o diagnóstico</button>
   </section>
 </div>
 <footer>
-  <p class="legal"><b>Aviso legal:</b> o diagnóstico e os valores apresentados são estimativas geradas automaticamente a partir das faixas informadas nas respostas e não representam garantia de faturamento ou de resultado. Resultados variam conforme produto, oferta, mercado e a forma como cada empresa aplica o material. As conversas exibidas são ilustrativas. O Venda Destravada é um material de consulta (PDF) e não substitui assessoria profissional.</p>
+  <p class="legal"><b>Aviso legal:</b> o diagnóstico e os valores apresentados são simulações hipotéticas geradas automaticamente a partir das faixas informadas nas respostas e não representam garantia de faturamento ou de resultado. Resultados variam conforme produto, oferta, mercado e a forma como cada empresa aplica o material. As conversas exibidas são ilustrativas. O Venda Destravada é um material de consulta (PDF) e não substitui assessoria profissional.</p>
   Venda Destravada · Suporte: <a href="mailto:lucasdoliveirarn1@gmail.com">lucasdoliveirarn1@gmail.com</a><br>
   <a href="/termos.html">Termos de uso</a> · <a href="/privacidade.html">Política de privacidade</a><br>
   CNPJ: 62.316.605/0001-43 · Este site não é afiliado ao WhatsApp nem à Meta.
@@ -213,12 +219,13 @@ footer a{color:#fff}
 (function(){
 var Q=[
  {id:'time',q:'Quantas pessoas atendem clientes pelo WhatsApp na sua empresa?',h:'Contando você, se também atende.',o:['Eu e mais 1','2 a 3 pessoas','4 a 10 pessoas','Mais de 10']},
- {id:'origem',q:'De onde vem a maior parte dos seus clientes?',h:'',o:['Anúncio pago (Meta, Google)','Instagram orgânico','Indicação','Um pouco de cada']},
  {id:'caro',q:'Quando o cliente diz "tá caro", o que seu time costuma fazer?',h:'Seja sincero. Ninguém vai ver suas respostas, mas o seu faturamento vê.',o:['Dá desconto','Explica o produto de novo','Responde "fico à disposição"','Cada um faz de um jeito']},
- {id:'morre',q:'Onde as conversas mais morrem?',h:'',o:['Logo depois do preço','No "vou pensar"','Visualiza e some','"Vou ver com meu sócio/marido"']},
+ {id:'morre',q:'Onde as conversas mais morrem?',h:'',o:['Logo depois do preço','No "vou pensar"','O cliente visualiza e some','"Vou ver com meu sócio/marido"']},
  {id:'follow',q:'Seu time faz follow-up de quem pediu orçamento e sumiu?',h:'',o:['Sempre, com um roteiro','Às vezes, cada um do seu jeito','Quase nunca','Não sei dizer']},
  {id:'padrao',q:'Existe um padrão escrito de respostas para objeções?',h:'',o:['Sim, e todos usam','Existe, mas quase ninguém usa','Não, cada um improvisa']},
- {id:'vol',q:'Quantas conversas por semana param sem virar venda?',h:'Uma estimativa já serve.',o:['Até 10','10 a 30','30 a 60','Mais de 60']},
+ {id:'novo',q:'Quanto tempo um vendedor novo leva para responder objeções com segurança?',h:'',o:['Poucos dias','Algumas semanas','Meses','Alguns nunca ficam seguros']},
+ {id:'melhor',q:'Se todo vendedor respondesse "tá caro" e "vou pensar" como o seu melhor vendedor, suas vendas aumentariam?',h:'',o:['Sim, com certeza','Provavelmente sim','Talvez','Acho que não']},
+ {id:'sol',q:'O que mais ajudaria seu time agora?',h:'',o:['Respostas prontas para copiar e colar na hora','Um treinamento longo de vendas','Contratar vendedores mais experientes','Deixar como está']},
  {id:'ticket',q:'Qual o valor médio de uma venda sua?',h:'Última pergunta.',o:['Até R$ 100','R$ 100 a R$ 300','R$ 300 a R$ 1.000','Mais de R$ 1.000']}
 ];
 var A={},i=0,started=false;
@@ -238,50 +245,55 @@ function render(){
 function next(){ if(i<Q.length-1){i++;render()} else finish() }
 $('back').onclick=function(){ if(i>0){i--;render()} };
 $('start').onclick=function(){ if(!started){started=true; try{fbq('trackCustom','QuizStart')}catch(e){}} show('quiz'); render() };
+$('redo').onclick=function(){ A={}; i=0; show('quiz'); render() };
 function finish(){
   $('barfill').style.width='100%'; show('loading');
   var msgs=['Analisando suas respostas…','Calculando o tamanho do vazamento…','Montando seu veredito…'],m=0;
+  $('lmsg').textContent=msgs[0];
   var t=setInterval(function(){m++; if(m<msgs.length){$('lmsg').textContent=msgs[m]} else {clearInterval(t); result()}},900);
 }
 function brl(v){return 'R$ '+Math.round(v).toLocaleString('pt-BR')}
 function result(){
-  // pontuação de dependência (0-100) a partir das respostas
   var s=0;
-  s+=[18,8,12,16][A.caro];          // reação ao "tá caro"
-  s+=[0,14,22,18][A.follow];        // follow-up
-  s+=[0,16,26][A.padrao];           // padrão escrito
-  s+=[4,8,12,14][A.time];           // tamanho do time
-  s+=[10,6,4,7][A.origem];          // lead pago custa mais
-  s=Math.max(12,Math.min(96,Math.round(s*100/96)));
+  s+=[18,8,12,16][A.caro]; s+=[0,14,22,18][A.follow]; s+=[0,16,26][A.padrao]; s+=[4,8,12,14][A.time]; s+=[2,8,14,18][A.novo];
+  s=Math.max(12,Math.min(96,Math.round(s*100/98)));
   var lvl=s>=65?'alta':(s>=40?'media':'baixa');
-  // gauge
   $('snum').textContent=s; $('garc').style.strokeDashoffset=String(283-283*s/100);
   $('garc').setAttribute('stroke',lvl==='alta'?'#EF4444':(lvl==='media'?'#F59E0B':'#22c55e'));
   var L=$('slvl'); L.className='lvl '+lvl; L.textContent={alta:'⚠ Dependência ALTA',media:'⚠ Dependência MÉDIA',baixa:'Dependência BAIXA'}[lvl];
   $('rtitle').innerHTML={alta:'Veredito: sua empresa está <span class="r">refém do seu vendedor.</span>',media:'Veredito: suas vendas estão <span class="r">vazando no improviso.</span>',baixa:'Veredito: seu time tem base, mas <span class="r">ainda deixa dinheiro na mesa.</span>'}[lvl];
-  // achados
   var F=[];
-  F.push(['<b>Na objeção de preço, seu time','</b> dá desconto. Isso corta a sua margem e ensina o cliente a sempre pedir desconto.','</b> explica o produto de novo. Sem descobrir a dúvida real, a explicação raramente muda a decisão.','</b> manda "fico à disposição". Essa resposta encerra a conversa, e o cliente compra de quem respondeu melhor.','</b> responde cada um de um jeito. O resultado varia conforme quem pegou a conversa.'][0]+['','','',''][0]);
-  F[0]='<b>Na objeção de preço, seu time</b>'+[' dá desconto. Você paga o anúncio, entrega a margem e ainda ensina o cliente a sempre pedir desconto.',' explica o produto de novo. O cliente já entendeu o produto. O que ninguém descobriu foi a dúvida real.',' manda "fico à disposição". É a frase que mais mata venda no WhatsApp: encerra a conversa e entrega o cliente para o concorrente.',' responde cada um de um jeito. Sua venda vira loteria: depende de quem pegou a conversa.'][A.caro];
+  F.push('<b>Na objeção de preço, seu time</b>'+[' dá desconto. Você paga o anúncio, entrega a margem e ainda ensina o cliente a sempre pedir desconto.',' explica o produto de novo. O cliente já entendeu o produto. O que ninguém descobriu foi a dúvida real.',' manda "fico à disposição". É a frase que mais mata venda no WhatsApp: encerra a conversa e entrega o cliente para o concorrente.',' responde cada um de um jeito. Sua venda vira loteria: depende de quem pegou a conversa.'][A.caro]);
   F.push('<b>Seu maior gargalo: '+['logo depois do preço','o "vou pensar"','o cliente que visualiza e some','"vou ver com meu sócio/marido"'][A.morre]+'.</b> '+['É onde a resposta certa mais faz diferença: mostrar valor antes de falar em desconto.','"Vou pensar" quase sempre esconde uma dúvida que ninguém perguntou.','Sem follow-up com roteiro, esse cliente não volta sozinho.','Quando outra pessoa decide, o vendedor precisa dar ao cliente os argumentos para levar.'][A.morre]);
   F.push('<b>Follow-up e padrão:</b> '+(A.padrao===0&&A.follow===0?'vocês já têm processo. O ganho está em respostas mais afiadas para cada objeção.':(A.padrao===2?'cada vendedor improvisa, então a venda depende do talento de quem atende.':'o padrão existe, mas não é usado no dia a dia, e cada um volta ao próprio jeito.'))+(A.follow>=2?' E quem some quase nunca recebe um follow-up.':''));
-  if(A.origem===0) F.push('<b>Você paga por cada lead.</b> Cada conversa que morre no atendimento é dinheiro de anúncio queimado, e o concorrente agradece.');
+  if(A.novo>=2) F.push('<b>Vendedor novo leva '+(A.novo===2?'meses':'tempo demais')+' para ficar seguro.</b> Enquanto isso, ele aprende errando com os clientes que você pagou para trazer.');
   $('finds').innerHTML=F.map(function(x){return '<div>⚠ '+x+'</div>'}).join('');
-  // em jogo
-  var vol=[8,20,45,70][A.vol]*4.3, tk=[70,200,600,1500][A.ticket], mes=vol*0.1*tk;
-  $('leakm').textContent=brl(vol*tk); $('stakem').textContent=brl(mes)+'/mês'; $('stakey').textContent=brl(mes*12); $('staked').textContent='~'+brl(mes/30);
+  // "você mesmo disse"
+  var S=[];
+  S.push(['Quando o cliente diz "tá caro", seu time dá desconto.','Quando o cliente diz "tá caro", seu time só explica o produto de novo.','Quando o cliente diz "tá caro", seu time responde "fico à disposição".','Cada vendedor responde "tá caro" de um jeito.'][A.caro]);
+  S.push(A.padrao===0?'Vocês já têm um padrão, mas ainda perdem conversas no '+['preço','"vou pensar"','sumiço','"vou ver com meu sócio"'][A.morre]+'.':(A.padrao===1?'O padrão existe, mas quase ninguém usa.':'Não existe padrão: cada um improvisa.'));
+  if(A.melhor<=1) S.push('Se todos respondessem como o seu melhor vendedor, suas vendas <b>aumentariam</b>.');
+  else if(A.melhor===2) S.push('Talvez suas vendas aumentassem se todos respondessem como o seu melhor vendedor.');
+  if(A.sol===0) S.push('O que mais ajudaria agora são <b>respostas prontas para copiar e colar</b>.');
+  $('said').innerHTML=S.map(function(x){return '<div><span>'+x+'</span></div>'}).join('');
+  $('saidclose').innerHTML=[
+    'Então a solução é exatamente essa: <b>um padrão de resposta pronto, que qualquer vendedor usa no mesmo dia, direto no WhatsApp.</b> É isso que o Venda Destravada entrega.',
+    'Treinamento longo leva semanas, e na hora do "tá caro" o vendedor esquece. O que funciona é <b>a resposta pronta aberta do lado do WhatsApp</b>, na hora em que o cliente trava. É isso que o Venda Destravada entrega.',
+    'Contratar vendedor experiente custa caro e você continua <b>refém de uma pessoa</b>: se ela sai, o resultado vai junto. Com um padrão, qualquer vendedor responde como o melhor. É isso que o Venda Destravada entrega.',
+    'Deixar como está é continuar pagando o anúncio para o concorrente fechar a venda. O primeiro passo custa menos que um almoço: <b>um padrão de resposta pronto para o time inteiro.</b>'][A.sol];
+  // simulação: 1 venda por vendedor por semana
+  var pessoas=[2,2.5,6,12][A.time], tk=[70,200,600,1500][A.ticket], mes=pessoas*4.3*tk;
+  $('leakm').textContent='+'+brl(mes); $('stakey').textContent='+'+brl(mes*12); $('staked').textContent='~'+brl(mes/4.3);
   var vez=Math.max(1,Math.floor(tk/37.9)); $('roi').innerHTML=tk>=37.9?'Uma única venda recuperada de <b>'+brl(tk)+'</b> paga o kit <b>'+vez+(vez>1?' vezes':' vez')+'</b>.':'Uma única venda recuperada já paga o kit.';
-  // oferta personalizada: gargalo primeiro
   var map=[['Objeções de preço','8 respostas para "tá caro", "achei mais barato", "dá desconto?"'],['Objeções de adiamento','7 respostas para "vou pensar", "depois eu vejo", "me chama semana que vem"'],['Follow-up de 7 dias','mensagens prontas para quem visualizou e sumiu'],['Quando outra pessoa decide','4 respostas para "vou falar com meu sócio/marido"']];
   var g=map[A.morre];
-  var items=['<li class="hl"><span><span class="tag">Para o seu gargalo</span><br><b>'+g[0]+':</b> '+g[1]+'</span></li>',
+  $('inc').innerHTML=['<li class="hl"><span><span class="tag">Para o seu gargalo</span><br><b>'+g[0]+':</b> '+g[1]+'</span></li>',
     '<li><span><b>30 respostas padrão</b> para as objeções que mais travam vendas, com índice para achar a frase em segundos</span></li>',
     (A.morre!==2?'<li><span><b>Follow-up de 7 dias</b> para quem pediu orçamento e sumiu</span></li>':''),
     '<li><span><b>Bônus 1:</b> Primeiro Contato, mensagens para o lead que chega do anúncio</span></li>',
     '<li><span><b>Bônus 2:</b> Recuperação de Clientes</span></li>',
-    '<li><span><b>Bônus 3:</b> 6 Prompts de IA para adaptar tudo ao seu negócio</span></li>'];
-  $('inc').innerHTML=items.join('');
-  try{fbq('trackCustom','QuizComplete',{nivel:lvl,score:s}); fbq('track','ViewContent',{content_name:'Venda Destravada',value:37.90,currency:'BRL'})}catch(e){}
+    '<li><span><b>Bônus 3:</b> 6 Prompts de IA para adaptar tudo ao seu negócio</span></li>'].join('');
+  try{fbq('trackCustom','QuizComplete',{nivel:lvl,score:s,solucao:A.sol}); fbq('track','ViewContent',{content_name:'Venda Destravada',value:37.90,currency:'BRL'})}catch(e){}
   show('result');
 }
 })();
